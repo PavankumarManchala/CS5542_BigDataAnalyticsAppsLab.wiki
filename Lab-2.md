@@ -1,4 +1,5 @@
 **Submitted by:**
+
 Pavankumar Manchala
 
 Class Id: 16
@@ -19,7 +20,7 @@ PyCharm IDE
 2.	numpy
 3.	matplotlib
 4.	opencv-python
-5.	Tensorflow
+5.      Tensorflow
 6.      PyRouge
 7.      BLEU score
 8.      Show and Tell model
