@@ -20,11 +20,11 @@ PyCharm IDE
 2.	numpy
 3.	matplotlib
 4.	opencv-python
-5.      Tensorflow
-6.      PyRouge
-7.      BLEU score
-8.      Show and Tell model
-9.      PIL
+5. Tensorflow
+6. PyRouge
+7. BLEU score
+8. Show and Tell model
+9. PIL
 
 ### **Extraction of Images from the URLs:**
 We used the SBU dataset and extracted the images from the URLs. The screenshot is as follows:
