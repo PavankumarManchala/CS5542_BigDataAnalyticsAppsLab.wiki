@@ -5,10 +5,10 @@ Team – 5
 ### **Objectives:**
 The main objective of this lab is to implement a bottom-up attention model to generate captions for an image.
 
-**### Technologies:**
+### **Technologies:**
 Pycharm – IDE for executing the python files
 
-**### Packages used:**
+### **Packages used:**
 pandas
 nltk
 numpy
@@ -18,10 +18,10 @@ BLEU score
 Inception_v4
 PIL
 
-**### Introduction:**
+### **Introduction:**
 Caption generation is the challenging artificial intelligence problem using NLP technique and computer vision. It requires the two pictures comprehension and language show from the field of Natural language processing. For sure, a depiction must catch the articles contained in a picture, yet it additionally should express how these items identify with one another, just as their characteristics and the exercises they are associated with.
 
-**### Results:**
+### **Results:**
 Using the MSCOCO dataset for the generation of features file.
 ![](https://github.com/PavankumarManchala/CS5542_BigDataAnalyticsAppsLab/blob/master/Lab4/Documentation/MSCOCO%20dataset.png?raw=true)
 
@@ -41,7 +41,7 @@ Image with BLEU score results and image captions:
 ![](https://github.com/PavankumarManchala/CS5542_BigDataAnalyticsAppsLab/blob/master/Lab4/Documentation/Blue%20score%20result%202.JPG?raw=true)
 ![](https://github.com/PavankumarManchala/CS5542_BigDataAnalyticsAppsLab/blob/master/Lab4/Documentation/Blue%20Score%20result.JPG?raw=true)
 
-**References:**
+### **References:**
 
 Show and Tell: A Neural Image Caption Generator -Oriol Vinyals, Alexander Toshev, Samy Bengio, Dumitru Erhan
 
