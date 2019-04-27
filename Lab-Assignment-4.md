@@ -8,7 +8,7 @@ The main objective of this lab is to implement a bottom-up attention model to ge
 **### Technologies:**
 Pycharm – IDE for executing the python files
 
-### **Packages used:**
+**### Packages used:**
 pandas
 nltk
 numpy
