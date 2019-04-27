@@ -1,4 +1,4 @@
-**### Submitted by:**
+### **Submitted by:**
 Pavankumar Manchala, 16
 Team – 5
 
@@ -42,5 +42,7 @@ Image with BLEU score results and image captions:
 ![](https://github.com/PavankumarManchala/CS5542_BigDataAnalyticsAppsLab/blob/master/Lab4/Documentation/Blue%20Score%20result.JPG?raw=true)
 
 **References:**
+
 Show and Tell: A Neural Image Caption Generator -Oriol Vinyals, Alexander Toshev, Samy Bengio, Dumitru Erhan
+
 https://arxiv.org/abs/1707.07998
